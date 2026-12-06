@@ -73,7 +73,7 @@ export function world(canvas,map,zone){
   if(!gl)throw Error('WebGL 不可用。请启用浏览器硬件加速或更换浏览器。');
   const program=gl.createProgram();
   for(const [type,source] of [
-    [gl.VERTEX_SHADER,'attribute vec3 p,c;attribute float e;uniform mat4 v,m;uniform float t;varying vec3 k;varying float d;varying float f;void main(){vec3 a=p;if(e<-.5)a.y+=.09*sin(a.x*.7+a.z*.45+t*2.);if(e< -1.5)a.x+=.10*sin(a.z*.5+t*2.);vec4 q=v*vec4(a,1.);gl_Position=m*q;d=-q.z;k=c;f=e;}'],
+    [gl.VERTEX_SHADER,'attribute vec3 p,c;attribute float e;uniform mat4 v,m;uniform mediump float t;varying mediump vec3 k;varying mediump float d,f;void main(){vec3 a=p;if(e<-.5)a.y+=.09*sin(a.x*.7+a.z*.45+t*2.);if(e< -1.5)a.x+=.10*sin(a.z*.5+t*2.);vec4 q=v*vec4(a,1.);gl_Position=m*q;d=-q.z;k=c;f=e;}'],
     [gl.FRAGMENT_SHADER,'precision mediump float;varying vec3 k;varying float d,f;uniform vec3 fog;uniform float t,sun;void main(){vec3 c=k*sun;if(f>0.)c+=k*f*(.28+.18*sin(t*3.));if(f<-.5&&f> -1.5)c+=vec3(.025,.055,.065)*sin(t*2.+d*.9);gl_FragColor=vec4(mix(c,fog,smoothstep(27.,106.,d)),1.);}']
   ]){
     const shader=gl.createShader(type);gl.shaderSource(shader,source);gl.compileShader(shader);
