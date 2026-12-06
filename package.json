@@ -1,0 +1,1 @@
+{"name":"wordquest-3d","version":"0.1.0","private":true,"type":"module","scripts":{"start":"node server.mjs","build":"node build.mjs","test":"node --test tests.mjs workbook-test.mjs","test:browser":"node browser-test.mjs"}}

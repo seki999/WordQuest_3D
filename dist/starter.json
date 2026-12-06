@@ -1,0 +1,267 @@
+{
+  "notes": [
+    {
+      "name": "内置演示词库",
+      "rows": [
+        [
+          "游戏示例内容。导入 XLSX 可使用原始释义、词性、音标和例句。"
+        ]
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "word": "volcano",
+      "pos": "n.",
+      "meaning": "火山",
+      "collocation": "active volcano",
+      "collocationZh": "活火山",
+      "exampleZh": "那座活火山最近再次喷发了。",
+      "example": "The active volcano erupted again recently.",
+      "uk": "/vɒlˈkeɪnəʊ/",
+      "us": "/vɑːlˈkeɪnoʊ/"
+    },
+    {
+      "word": "bulb",
+      "pos": "n.",
+      "meaning": "灯泡",
+      "collocation": "replace a bulb",
+      "collocationZh": "更换灯泡",
+      "exampleZh": "请在天黑前更换灯泡。",
+      "example": "Please replace the bulb before dark.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "coil",
+      "pos": "n.",
+      "meaning": "线圈",
+      "collocation": "copper coil",
+      "collocationZh": "铜线圈",
+      "exampleZh": "铜线圈为装置供电。",
+      "example": "The copper coil powers the device.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "pole",
+      "pos": "n.",
+      "meaning": "杆",
+      "collocation": "flag pole",
+      "collocationZh": "旗杆",
+      "exampleZh": "旗杆立在桥边。",
+      "example": "The flag pole stands by the bridge.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "ribbon",
+      "pos": "n.",
+      "meaning": "丝带",
+      "collocation": "blue ribbon",
+      "collocationZh": "蓝色丝带",
+      "exampleZh": "她在礼物上系了一条蓝色丝带。",
+      "example": "She tied a blue ribbon around the gift.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "inn",
+      "pos": "n.",
+      "meaning": "旅馆",
+      "collocation": "country inn",
+      "collocationZh": "乡间旅馆",
+      "exampleZh": "客人们住在一家乡间旅馆。",
+      "example": "The guests stayed at a country inn.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "gown",
+      "pos": "n.",
+      "meaning": "长礼服",
+      "collocation": "evening gown",
+      "collocationZh": "晚礼服",
+      "exampleZh": "她为晚宴选了一件红色礼服。",
+      "example": "She chose a red evening gown for the dinner.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "stripe",
+      "pos": "n.",
+      "meaning": "条纹",
+      "collocation": "blue stripes",
+      "collocationZh": "蓝色条纹",
+      "exampleZh": "请给我拿一件带蓝色条纹的衬衫。",
+      "example": "Please bring me a shirt with blue stripes.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "leap",
+      "pos": "v.",
+      "meaning": "跳跃",
+      "collocation": "leap over",
+      "collocationZh": "跳过",
+      "exampleZh": "骑士跳过了倒下的树。",
+      "example": "The knight leaped over the fallen tree.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "hedge",
+      "pos": "n.",
+      "meaning": "树篱",
+      "collocation": "trim a hedge",
+      "collocationZh": "修剪树篱",
+      "exampleZh": "园丁在清晨修剪了树篱。",
+      "example": "The gardener trimmed the hedge early in the morning.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "slip",
+      "pos": "v.",
+      "meaning": "滑倒",
+      "collocation": "slip on ice",
+      "collocationZh": "在冰上滑倒",
+      "exampleZh": "一位旅客在冰上滑倒了。",
+      "example": "A traveler slipped on the ice.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "reap",
+      "pos": "v.",
+      "meaning": "收割",
+      "collocation": "reap the harvest",
+      "collocationZh": "收割庄稼",
+      "exampleZh": "村民在秋天收割庄稼。",
+      "example": "The villagers reap the harvest in autumn.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "holy",
+      "pos": "adj.",
+      "meaning": "神圣的",
+      "collocation": "holy site",
+      "collocationZh": "圣地",
+      "exampleZh": "请在进入圣地前轻声说话。",
+      "example": "Please speak quietly before you enter the holy site.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "saint",
+      "pos": "n.",
+      "meaning": "圣人",
+      "collocation": "patron saint",
+      "collocationZh": "守护圣人",
+      "exampleZh": "这座小镇每年纪念它的守护圣人。",
+      "example": "The town honors its patron saint every year.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "chorus",
+      "pos": "n.",
+      "meaning": "合唱；副歌",
+      "collocation": "join the chorus",
+      "collocationZh": "加入合唱",
+      "exampleZh": "每个人都可以加入合唱。",
+      "example": "Everyone can join the chorus.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "auxiliary",
+      "pos": "adj.",
+      "meaning": "辅助的",
+      "collocation": "auxiliary power",
+      "collocationZh": "辅助电源",
+      "exampleZh": "主电源断开时，辅助电源会自动启动。",
+      "example": "The auxiliary power comes on when the main supply fails.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "sphere",
+      "pos": "n.",
+      "meaning": "球体",
+      "collocation": "glowing sphere",
+      "collocationZh": "发光的球体",
+      "exampleZh": "穿过桥，找到那个发光的球体。",
+      "example": "Walk across the bridge and find the glowing sphere.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "cosmos",
+      "pos": "n.",
+      "meaning": "宇宙",
+      "collocation": "explore the cosmos",
+      "collocationZh": "探索宇宙",
+      "exampleZh": "新望远镜帮助科学家探索宇宙。",
+      "example": "The new telescope helps scientists explore the cosmos.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "exterior",
+      "pos": "n.",
+      "meaning": "外部",
+      "collocation": "building exterior",
+      "collocationZh": "建筑外部",
+      "exampleZh": "施工人员明天会检查建筑外部。",
+      "example": "The crew will inspect the building exterior tomorrow.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "disintegrate",
+      "pos": "v.",
+      "meaning": "解体",
+      "collocation": "begin to disintegrate",
+      "collocationZh": "开始解体",
+      "exampleZh": "护盾受到第二次冲击后开始解体。",
+      "example": "The shield began to disintegrate after the second impact.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "costume",
+      "pos": "n.",
+      "meaning": "服装；戏服",
+      "collocation": "wear a costume",
+      "collocationZh": "穿戏服",
+      "exampleZh": "工作人员将在活动中穿戏服。",
+      "example": "The staff will wear costumes at the event.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "therefore",
+      "pos": "adv.",
+      "meaning": "因此",
+      "collocation": "and therefore",
+      "collocationZh": "因此",
+      "exampleZh": "大厅正在维修，因此请使用侧门。",
+      "example": "The hall is under repair. Therefore, please use the side entrance.",
+      "uk": "",
+      "us": ""
+    },
+    {
+      "word": "doom",
+      "pos": "n.",
+      "meaning": "厄运；毁灭",
+      "collocation": "a sense of doom",
+      "collocationZh": "末日感",
+      "exampleZh": "随着天空变暗，一种不祥的感觉笼罩了全城。",
+      "example": "A sense of doom fell over the city as the sky darkened.",
+      "uk": "",
+      "us": ""
+    }
+  ]
+}
